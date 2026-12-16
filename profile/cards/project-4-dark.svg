@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="166" viewBox="0 0 630 166" role="img" aria-label="Telegram-MCP: An MCP server for Telegram.">
+<style>text{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+.p{animation:p 12s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes p{0%{opacity:0;transform:scale(.3)}5%,90%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.3)}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect x="1" y="1" width="628" height="164" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/><text x="28" y="46" font-size="26" fill="#FBF3EC" font-weight="700">Telegram-MCP</text><text x="28" y="86" font-size="17" fill="#A98F8B" >An MCP server for Telegram.</text><g class="p" style="animation-delay:0.80s"><rect x="500" y="112" width="102" height="28" rx="7" fill="#24100F"/><text x="551" y="131" font-size="15" fill="#FBF3EC" text-anchor="middle">telegram</text></g><g class="p" style="animation-delay:1.00s"><rect x="438" y="112" width="52" height="28" rx="7" fill="#24100F"/><text x="464" y="131" font-size="15" fill="#FBF3EC" text-anchor="middle">mcp</text></g></svg>

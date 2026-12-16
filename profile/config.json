@@ -1,0 +1,25 @@
+{
+  "username": "I-SHOW-AKIRU200",
+  "name": "AKIRU",
+  "role": "Full stack & blockchain developer",
+  "location": "New York, US",
+  "about": [
+    ["building a new Minecraft game mod", "now"],
+    ["learning Java", "now"],
+    ["shipped an Android debug APK build workflow for Kiln", "Dec 2026"],
+    ["looking for a designer for my Minecraft mod", "open"]
+  ],
+  "stack": ["Next.js","React","TypeScript","JavaScript","Tailwind","Node.js","Python","Java","HTML5","CSS","Supabase","SQL","MongoDB","Web3","Docker","Git"],
+  "projects": [
+    {"repo":"F1-PORTFOLIO","text":"A Formula 1 themed portfolio.","language":"TypeScript","tags":["portfolio","web"]},
+    {"repo":"AKIRU-ICONS","text":"An icon collection by AKIRU.","language":"","tags":["icons","assets"]},
+    {"repo":"Kiln","text":"An app with Android builds and CI.","language":"","tags":["android","ci"]},
+    {"repo":"Telegram-MCP","text":"An MCP server for Telegram.","language":"","tags":["mcp","telegram"]}
+  ],
+  "links": {
+    "GitHub": "https://github.com/I-SHOW-AKIRU200",
+    "YouTube": "https://youtube.com/@ishowakiru",
+    "Telegram": "https://t.me/I_SHOW_AKIRU",
+    "Email": "mailto:a69881018@gmail.com"
+  }
+}
