@@ -16,8 +16,8 @@ function sample() {
 const data = fs.existsSync(new URL('data/github.json', dir)) ? read('data/github.json') : sample();
 
 const themes = {
-  light: { card:'#FBF3EC', border:'#EAD3CC', text:'#1E0B0C', dim:'#7A5E5A', sq:['#F1E2DD','#F7C6BF','#F08A80','#E1141A','#9A0B10'] },
-  dark:  { card:'#140A0B', border:'#2E1A1C', text:'#FBF3EC', dim:'#A98F8B', sq:['#24100F','#5A0D12','#9A1218','#E1141A','#FF5A5E'] },
+  light: { card:'#F3FBF5', border:'#CFE6D5', text:'#0B1E10', dim:'#5A7A63', sq:['#E0EFE3','#ACEEBB','#4AC26B','#2DA44E','#116329'] },
+  dark:  { card:'#0A140D', border:'#1A2E20', text:'#F3FBF5', dim:'#8BA993', sq:['#0F2416','#0E4429','#006D32','#2DA44E','#39D353'] },
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[c]));
 const sq = (x, y, s, fill, delay, extra = '') =>
@@ -42,9 +42,9 @@ const font = { A:['01110','10001','10001','11111','10001','10001','10001'], K:['
 const cards = {
   header(t, mode) {
     let b = '';
-    const shades = ['#F7C6BF','#F4A8A0','#F08A80','#E84F4D','#E1141A','#9A0B10'];
+    const shades = ['#ACEEBB','#7BD88F','#4AC26B','#3BB35C','#2DA44E','#116329'];
     // dark mode: light pixels glow, dark pixels recede
-    const darkShades = ['#FFB3B5','#FF5A5E','#E1141A','#9A1218','#6E1015','#4A0C10'];
+    const darkShades = ['#B3FFC0','#39D353','#2DA44E','#006D32','#0A5A2A','#07381C'];
     portrait.forEach((v, i) => { const x = 30 + (i % 40) * 9, y = 30 + Math.floor(i / 40) * 9;
       b += sq(x, y, 8, v === 0 ? t.sq[0] : (mode === 'light' ? shades : darkShades)[v - 1], (i % 40 + Math.floor(i / 40)) * .025); });
     const letters = [...cfg.name.toUpperCase()].filter(c => font[c]);
